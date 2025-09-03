@@ -1,0 +1,157 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #ffffff, #7ca5e2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+nav {
+  width: 100%;
+  background-color: #7ca5e2;
+  display: flex;
+  justify-content: center;
+  padding: 10px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+nav button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+  padding: 10px 20px;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  border-radius: 5px;
+}
+
+nav button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+main#contenido {
+  margin-top: 30px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+main input[type="text"] {
+  font-size: 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 8px;
+  width: 80%;
+  text-align: right;
+  box-shadow: inset 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+#resultado {
+  border: 2px solid #010430;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 15px auto;
+  width: 80%;
+  text-align: right;
+  font-size: 20px;
+  color: #333;
+  background-color: #f1f8e9;
+  box-shadow: inset 1px 1px 5px rgba(0,0,0,0.1);
+}
+
+main div button {
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 5px;
+  background-color: #010430;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: background 0.3s, transform 0.2s;
+  width: 70px;
+  height: 70px;
+}
+
+main div button:hover {
+  background-color: #010430;
+  transform: scale(1.05);
+}
+
+main div {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  justify-items: center;
+  margin-top: 10px;
+}
+
+main ul {
+  list-style: none;
+  padding: 0;
+}
+
+main ul li {
+  background: #f1f1f1;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 16px;
+  box-shadow: inset 1px 1px 4px rgba(0,0,0,0.1);
+}
+
+main h2 {
+  margin-bottom: 15px;
+  color: #010430;
+}
+
+main p {
+  color: #444;
+  line-height: 1.5;
+}
+main div button.btn-borrar {
+  all: unset; 
+  grid-column: 1 / -1; 
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 9999px;
+  background-color: #e74c3c;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+main div button.btn-borrar:hover {
+  background-color: #7ca5e2;
+  transform: translateY(-2px);
+}
+main div button.btn-borrar {
+  grid-column: 1 / -1; 
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  font-size: 18px;
+  border-radius: 9999px;
+  background-color: #7ca5e2 !important;
+  color: #fff !important;
+  cursor: pointer;
+}
+
+main div button.btn-borrar:hover {
+  background-color: #7ca5e2 !important;
+}
